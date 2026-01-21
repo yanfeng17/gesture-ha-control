@@ -1,0 +1,13 @@
+{
+  ".url": {
+    "gesture-ha-control.main": {
+      "title": "手势控制中心",
+      "icon": "images/icon-{0}.png",
+      "type": "url",
+      "protocol": "http",
+      "port": "18501",
+      "url": "/",
+      "allUsers": true
+    }
+  }
+}

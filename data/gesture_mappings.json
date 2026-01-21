@@ -1,0 +1,29 @@
+[
+  {
+    "gesture": "OPEN_PALM",
+    "action": {
+      "domain": "switch",
+      "service": "toggle",
+      "entity_id": "switch.zimi_cn_1058622478_dhkg01_on_p_2_1"
+    },
+    "description": "张开手掌→开关灯"
+  },
+  {
+    "gesture": "POINTING_UP",
+    "action": {
+      "domain": "media_player",
+      "service": "media_play_pause",
+      "entity_id": "media_player.xiaomi_cn_978780199_oh2"
+    },
+    "description": "食指向上→音箱播放/暂停"
+  },
+  {
+    "gesture": "PEACE",
+    "action": {
+      "domain": "button",
+      "service": "press",
+      "entity_id": "button.xiaomi_cn_978780199_oh2_wake_up_a_5_1"
+    },
+    "description": "剪刀手→唤醒音箱"
+  }
+]

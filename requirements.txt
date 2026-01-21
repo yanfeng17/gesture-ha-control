@@ -1,0 +1,9 @@
+opencv-python-headless
+mediapipe
+requests
+streamlit
+pyyaml
+watchdog
+numpy
+pillow
+flask

@@ -1,0 +1,38 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Windows 特定文件
+*.bat
+Thumbs.db
+desktop.ini
+
+# 运行时数据
+# data/
+*.log
+
+# 测试文件
+tests/
+*.test
+
+# 文档
+*.md
+!README.md

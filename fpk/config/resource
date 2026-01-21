@@ -1,0 +1,10 @@
+{
+  "docker-project": {
+    "projects": [
+      {
+        "name": "gesture-ha-control-stack",
+        "path": "docker"
+      }
+    ]
+  }
+}

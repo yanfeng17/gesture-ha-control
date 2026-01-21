@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  gesture-ha-control:
+    image: crpi-e3vuk2tn55669vwt.cn-shenzhen.personal.cr.aliyuncs.com/yan_feng/gesture-ha-control:v2.0.17
+    container_name: gesture-ha-control
+    ports:
+      - "8501:8501"  # Streamlit 前端
+      - "5000:5000"  # Flask 后端 API
+    environment:
+      # Home Assistant 配置
+      - HA_URL=${HA_URL:-http://homeassistant.local:8123}
+      - HA_TOKEN=${HA_TOKEN:-}
+      
+      # 摄像头配置
+      # 0 = 默认摄像头, 1 = 第二个摄像头, 或使用 RTSP URL
+      - CAMERA_SOURCE=${CAMERA_SOURCE:-0}
+    
+    # 如果需要访问物理摄像头，取消下面的注释
+    # devices:
+    #   - /dev/video0:/dev/video0
+    
+    restart: unless-stopped
+    
+    # 健康检查
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/status"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

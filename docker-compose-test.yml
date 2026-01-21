@@ -1,0 +1,11 @@
+services:
+  gesture-ha-control:
+    image: crpi-e3vuk2tn55669vwt.cn-shenzhen.personal.cr.aliyuncs.com/yan_feng/gesture-ha-control:latest
+    container_name: gesture-ha-control
+    ports:
+      - "18501:8501"
+    environment:
+      - HA_URL=
+      - HA_TOKEN=
+      - CAMERA_SOURCE=0
+    restart: unless-stopped

@@ -1,0 +1,15 @@
+appname=gesture-ha-control
+version=2.6.7
+display_name=手势控制中心
+desc=基于手势识别的 Home Assistant 智能家居控制系统。支持多种手势识别，可通过摄像头实时检测手势并触发 Home Assistant 自动化场景。支持本地摄像头和 RTSP 网络摄像头，提供友好的 Web 界面进行配置管理。
+arch=x86_64
+source=thirdparty
+maintainer=YanFeng
+maintainer_url=https://github.com/yanfeng17
+distributor=YanFeng
+distributor_url=https://github.com/yanfeng17
+os_min_version=0.9.0
+desktop_uidir=ui
+desktop_applaunchname=gesture-ha-control.main
+service_port=18501
+checkport=true

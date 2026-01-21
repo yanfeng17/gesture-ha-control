@@ -1,0 +1,24 @@
+camera:
+  fps: 15
+  height: 480
+  source: rtsp://admin:ZYF001026@192.168.31.200:554/stream1&channel=1
+  width: 640
+gesture:
+  confidence_threshold: 0.5
+  cooldown: 3.81
+  enabled_gestures:
+    CLOSED_FIST: true
+    I_LOVE_YOU: true
+    OK_SIGN: true
+    OPEN_PALM: true
+    PEACE: true
+    POINTING_UP: true
+    THUMBS_DOWN: true
+    THUMBS_UP: true
+  min_detections: 2
+ha:
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiI2NDQ1YjUxZTI1MDM0YjM3OGFhOTA2ZTcxZWUxNWZhMiIsImlhdCI6MTc2ODkwMDIyOCwiZXhwIjoyMDg0MjYwMjI4fQ.lWiUiX7IQnWeNNOBnOHD78Akh7SyGh-apdW6sCQlw8Y
+  url: http://192.168.31.188:8123/
+  verify_ssl: false
+logging:
+  level: INFO
