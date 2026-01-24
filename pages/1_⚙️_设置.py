@@ -11,8 +11,11 @@ sys.path.append(root_dir)
 from core.config_manager import config_manager
 from core.ha_client import HomeAssistantClient
 from core.video_capture import VideoCapture
+from core.auth_gate import require_auth
 
 st.set_page_config(page_title="Settings", page_icon="⚙️")
+if not require_auth():
+    st.stop()
 st.title("⚙️ 系统设置")
 
 # HA Configuration

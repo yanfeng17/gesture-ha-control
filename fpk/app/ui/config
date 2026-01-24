@@ -1,7 +1,7 @@
 {
   ".url": {
     "gesture-ha-control.main": {
-      "title": "手势控制中心",
+      "title": "AI手势控制",
       "icon": "images/icon-{0}.png",
       "type": "url",
       "protocol": "http",

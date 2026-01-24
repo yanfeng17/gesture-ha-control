@@ -15,6 +15,7 @@ from core.config_manager import config_manager
 from core.ha_client import HomeAssistantClient
 from core.service_translations import translate_service_desc
 from core.gesture_names import get_cn_name, GESTURE_NAMES_CN
+from core.auth_gate import require_auth
 
 # Initialize a temporary ActionDispatcher just to read/write files
 class ConfigEditor:
@@ -115,6 +116,8 @@ def fetch_ha_data():
     return entities, actions_list, {}
 
 st.set_page_config(page_title="Gestures", page_icon="🖐️")
+if not require_auth():
+    st.stop()
 st.title("🖐️ 手势动作映射")
 
 st.info("参考 Home Assistant 开发者工具设计的配置界面。选择动作，然后选择目标实体。")

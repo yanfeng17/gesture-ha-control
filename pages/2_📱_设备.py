@@ -12,8 +12,11 @@ from core.config_manager import config_manager
 from core.ha_client import HomeAssistantClient
 from core.gesture_names import get_cn_name
 from core.service_translations import translate_service_desc
+from core.auth_gate import require_auth
 
 st.set_page_config(page_title="Devices", page_icon="📱")
+if not require_auth():
+    st.stop()
 st.title("📱 设备浏览器")
 
 # Auto-initialize client from config if not in session

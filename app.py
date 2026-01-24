@@ -10,6 +10,7 @@ import atexit
 # Add to path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from core.gesture_names import get_cn_name
+from core.auth_gate import require_auth
 
 st.set_page_config(
     page_title="Gesture HA Control",
@@ -17,6 +18,9 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
+
+if not require_auth():
+    st.stop()
 
 st.title("🖐️ 手势控制仪表盘")
 
